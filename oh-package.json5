@@ -1,0 +1,12 @@
+{
+  "modelVersion": "5.0.5",
+  "name": "smart-dorm-lab",
+  "version": "1.0.0",
+  "description": "智宿联动实验室——鸿蒙 ArkTS 期末大作业：智能宿舍自动化规则编排与 Mock 环境演练",
+  "main": "entry/src/main/ets/pages/Index.ets",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {},
+  "author": "23241lmh",
+  "license": "MIT"
+}
