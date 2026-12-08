@@ -143,7 +143,7 @@ DevEco Studio 中右键 `entry/src/test` → `Run 'LocalUnit.test'`（本地单�
 | --- | --- |
 | ![杀进程前](docs/screenshots/restore_01.png) | ![重开后](docs/screenshots/restore_02.png) |
 
-**演示视频**：`docs/demo.mp4`（98 秒，H.264，720×1554，模拟器逐帧录制后用 ffmpeg 编码）
+**演示视频**：`docs/demo.mp4`（91 秒，H.264 768×1440，含片头卡片与四段中文字幕：总览 → 规则 → 演练/冲突 → 记录/持久化，剪辑掉了开头桌面与尾部静止画面）
 
 - 操作动图速览：`docs/demo.gif`（2 帧/秒）
 - 重新生成：`_tools/capture_video_frames.ps1` 抓帧 → `_tools/extract_ffmpeg.py` 解出 ffmpeg → `_tools/encode_mp4.ps1` 编码
@@ -156,7 +156,7 @@ DevEco Studio 中右键 `entry/src/test` → `Run 'LocalUnit.test'`（本地单�
 | `docs/软件需求说明书.docx` | 开发前的需求说明书：功能范围、模块划分与分工、数据模型、接口、测试与验收方式 |
 | `docs/录屏脚本.md` | 3 分钟录屏分镜与旁白 |
 | `docs/screenshots/` | 运行截图 |
-| `docs/demo.mp4` | 运行演示视频（98 秒） |
+| `docs/demo.mp4` | 运行演示视频（91 秒，带片头与字幕） |
 | `docs/demo.gif` | 操作动图速览 |
 
 ## 七、核心代码位置（便于评阅）
