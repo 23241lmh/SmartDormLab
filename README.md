@@ -151,3 +151,14 @@ DevEco Studio 中右键 `entry/src/test` → `Run 'LocalUnit.test'`（本地单�
 ## 八、许可
 
 仅用于课程作业提交，MIT License。
+
+## 九、提交记录
+
+- `380d5af` chore: 初始化 SmartDormLab 工程骨架与构建配置
+- `bee5481` feat: 数据模型、默认规则与规则引擎（冲突裁决/预检/统计）
+- `53c0972` feat: 全局状态与 Preferences 持久化（含脏数据回退）
+- `7d75e47` feat: 四页界面、组件化与规则编辑页
+- `7e2090f` test: 23 条本地单元测试（正常/边界/异常/编解码）
+- `a00b7e3` docs: 需求说明书、README、界面截图与录屏脚本
+
+> 仓库：<https://github.com/23241lmh/SmartDormLab>
